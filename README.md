@@ -6,7 +6,7 @@
 This repository contains materials for a study examining whether self-silencing mediates the relationship between extraversion and friendship satisfaction within a single close platonic friendship. It includes the dataset, SPSS outputs, figures, and the final manuscript.
 
 ## Repository Contents
-* `extraversion_selfsilencing_friendship_mediation`: Final APA manuscript in PDF format.
+* `written_report/extraversion_selfsilencing_friendship_mediation.pdf`: Final APA manuscript in PDF format.
 * `appendix/`: Figures, tables, questionnaire items, and regression diagrams.
 * `spss_outputs/`: SPSS outputs for Cronbach’s alpha, inter-item correlations, descriptive statistics, and regression models (PDF and SPV files).
 * `raw_data/`: Both cleaned and original datasets, questionnaire items, and dataset description.
